@@ -1,0 +1,30 @@
+/* Custom styles for Plum Design Build */
+
+body {
+    font-family: 'Open Sans Condensed', sans-serif;
+}
+
+.box-shadow {
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+.card {
+    margin-bottom: 1rem;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.card-img-top {
+    width: 100%;
+    height: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .card-text {
+        font-size: 18px !important;
+        line-height: 28px !important;
+    }
+}
